@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "indonesian-sentiment-edge"
+version = "1.0.0"
+description = "Indonesian sentiment analysis optimized for edge devices"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "I Made Artha Agastya", email = "artha.agastya@gmail.com"}
+]
+keywords = ["nlp", "sentiment-analysis", "indonesian", "onnx", "edge", "distillation"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.10",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "numpy>=1.24",
+    "onnxruntime>=1.16",
+    "transformers>=4.35",
+]
+
+[project.optional-dependencies]
+inference = ["fastapi>=0.110", "uvicorn>=0.27"]
+dev = ["pytest>=7.0", "ruff>=0.1", "mypy>=1.0"]
+
+[project.urls]
+Homepage = "https://github.com/arthaAgastya/indonesian-sentiment-edge"
+Repository = "https://github.com/arthaAgastya/indonesian-sentiment-edge"
+HuggingFace = "https://huggingface.co/artha-agastya/indonesian-sentiment-edge"
+
+[project.scripts]
+sentiment-serve = "inference.server:main"
+
+[tool.setuptools.packages.find]
+include = ["inference*", "scripts*", "data*"]
