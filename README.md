@@ -1,7 +1,7 @@
 ---
 language:
   - id
-license: mit
+license: apache-2.0
 library_name: transformers
 pipeline_tag: text-classification
 tags:
@@ -22,7 +22,7 @@ tags:
   <img alt="Python" src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white">
   <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-ee4c2c?logo=pytorch&logoColor=white">
   <img alt="ONNX" src="https://img.shields.io/badge/ONNX-005DAE?logo=onnx&logoColor=white">
-  <img alt="License" src="https://img.shields.io/badge/License-MIT-green">
+  <img alt="License" src="https://img.shields.io/badge/License-Apache2.0-blue">
   <img alt="Hugging Face" src="https://img.shields.io/badge/🤗%20Hugging%20Face-Model-ffcf4b">
 </p>
 
@@ -62,7 +62,7 @@ Fine-tuned on `carant-ai/indonesian_sentiment_dataset` (50,000 samples, 3 epochs
 | **File Size** | ~498 MB |
 | **Languages** | Indonesian (id) |
 | **Labels** | negative · neutral · positive |
-| **License** | MIT |
+| **License** | Apache-2.0 |
 
 ## 🚀 Quick Start
 
@@ -193,5 +193,5 @@ docker run -p 8001:8001 indonesian-sentiment-edge:latest
 ---
 
 <p align="center">
-  Built with 🇮🇩 by <a href="https://github.com/arthaAgastya">I Made Artha Agastya</a> · MIT License
+  Built with 🇮🇩 by <a href="https://github.com/arthaAgastya">I Made Artha Agastya</a> · Apache-2.0 License
 </p>

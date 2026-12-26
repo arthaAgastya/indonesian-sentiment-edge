@@ -7,7 +7,7 @@ tags:
 - onnx
 - edge
 - text-classification
-license: mit
+license: apache-2.0
 pipeline_tag: text-classification
 metrics:
 - f1
@@ -44,7 +44,7 @@ A fine-tuned Indonesian sentiment classifier exported to ONNX for edge deploymen
 | **File Size** | ~498 MB |
 | **Languages** | Indonesian (id) |
 | **Labels** | positive, negative, neutral |
-| **License** | MIT |
+| **License** | Apache-2.0 |
 | **Fine-tuned Dataset** | carant-ai/indonesian_sentiment_dataset (50k samples) |
 
 ## Training Results
